@@ -445,6 +445,9 @@ namespace MotoRecoViewer
                 case "#GPS_Distance":
                     return 0;
 
+                // CANID 7FD は MotoRecoPico が書く GPS の測位時刻（UTC の Unix ミリ秒）と測位品質。
+                // 7FF/7FE と同じく予約済みの擬似 ID。Viewer ではデコードしない（ルールが無いので無視される）。
+
 
 
                 // CANID any
