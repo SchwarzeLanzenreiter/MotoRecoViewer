@@ -225,15 +225,18 @@ namespace MotoRecoViewer
 
                 // CANID 29C
                 // BMW FrStroke
-                // (LoData7*256+Data6)/5
+                // (LoData7*256+Data6-90)/3.9 [mm]
+                // 0=フルエクステンション。オフセットは2026年ログのトップアウト平坦部(Fr約90, Rr約100)から、
+                // スケールは走行中の最大値(Fr 910, Rr 731)をGSA LCのホイールトラベル210/220mmに対応させた(2026-10-28)。
                 case "#BMW_FrStroke":
-                    return ((nibble & data[6])*256d + data[5])/5d;
+                    return ((nibble & data[6])*256d + data[5] - 90d)/3.9d;
 
                 // CANID 29C
                 // BMW RrStroke
-                // (Data8*16+HiData7)/3
+                // (Data8*16+HiData7-100)/2.87 [mm]
+                // 0=フルエクステンション。オフセット/スケールの根拠はFrStrokeと同じ(2026-10-28)。
                 case "#BMW_RrStroke":
-                    return (data[7] * 16d + (data[6] >> 4)) / 3d;
+                    return (data[7] * 16d + (data[6] >> 4) - 100d) / 2.87d;
 
                 // CANID 10C
                 // BMW LeanAngle
