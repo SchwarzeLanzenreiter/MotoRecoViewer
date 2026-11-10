@@ -94,9 +94,10 @@
 |---|---|---|---|
 | このコミット | 110 の ThrottelGripPosition（Data6）を 生値/255×100 [%] から 生値/255×5 [V] に。計算式の選択画面の初期範囲も 0〜100 から 0〜5 に | 全閉 36、全開 235〜236 で 0 にも 255 にも届かず、開度ではなくセンサー電圧の比率と見られるため、0〜5 V と想定して表示する（全閉 約 0.71 V、全開 約 4.62 V）。5 V 基準であることは CAN からは確認できていない | Schwarze（「0-5V表示と想定して出したい」）／Claude |
 | このコミット（2 件目） | チャンネル名を Throttel Grip Position から APS Voltage に、計算式の名前を #BMW_ThrottelGripPosition から #BMW_APS_Voltage に。コメントも APS Voltage に統一。旧名の計算式は同じ式（V）として残す | 電圧表示にしたので、開度と紛らわしい名前をやめるため。旧名を残すのは、既存の ddf が旧名を参照していて、消すとそのチャンネルが読めなくなるため | Schwarze（「チャンネル名は APS Voltage に」）／Claude（旧名の互換） |
+| このコミット（3 件目） | 旧名の計算式 #BMW_ThrottelGripPosition を削除 | 利用者が「消して OK」と判断。旧名を参照する ddf は #BMW_APS_Voltage に直す必要がある | Schwarze（「消してOK」） |
 
-- 既存の ddf ファイルはチャンネル名（Throttel Grip Position）とグラフ範囲（0〜100）を自分で持っている。ddf は変更していないので、既存の ddf では値だけが V になる。名前と範囲を揃えるには、Viewer 上でチャンネルを APS Voltage に入れ替えて保存する。
-- MotoRecoMovie・MotoNavi・MotoRecoCloud のグリップ位置は % のまま。
+- 既存の ddf ファイルはチャンネル名（Throttel Grip Position）・計算式名・グラフ範囲（0〜100）を自分で持っている。旧名の計算式を消したので、旧名のままの ddf ではこのチャンネルが 0 になる。ddf 側を APS Voltage / #BMW_APS_Voltage / 0〜5 に直すこと。
+- 同じ変更を MotoRecoMovie（869307d）、MotoNavi シミュレーター（b84cd75）、スマホアプリ（059bd78）にも入れた。MotoRecoCloud はこの信号を使っていない。
 
 ## 未決・保留
 
