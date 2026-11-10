@@ -175,7 +175,7 @@ namespace MotoRecoViewer
                     string[] item203 = { "ThrottelPosition", "10C", "#BMW_ThrottelPosition", "-256", "0", "100" };
                     ListViewItem.Items.Add(new ListViewItem(item203));
 
-                    string[] item204 = { "Throttel Grip Position", "110", "#BMW_ThrottelGripPosition", "-16711681", "0", "100" };
+                    string[] item204 = { "Throttel Grip Position", "110", "#BMW_ThrottelGripPosition", "-16711681", "0", "5" };
                     ListViewItem.Items.Add(new ListViewItem(item204));
 
                     //string[] item205 = { "Ignition Timing", "110", "#BMW_IgnitionTiming", "-65408", "0", "100" };
