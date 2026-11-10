@@ -196,10 +196,12 @@ namespace MotoRecoViewer
                 //    return ((nibble & data[3])*256d + data[2]) / 5d;
 
                 // CANID 110
-                // BMW Throttel Grip Position
+                // BMW APS Voltage (APS = Accelerator Position Sensor、スロットルグリップのセンサー)
                 // Data6/255*5 [V]
-                // グリップセンサーの電圧と想定して0-5Vで表示する(255=5V)。全閉36(約0.71V)、全開235-236(約4.62V)で
+                // APSの電圧と想定して0-5Vで表示する(255=5V)。全閉36(約0.71V)、全開235-236(約4.62V)で
                 // 0にも255にも届かないため、開度ではなく電圧比と見られる。5V基準であることはCANからは確認できない(2026-11-11)。
+                // 旧名 #BMW_ThrottelGripPosition は、既存のddfファイルが参照しているので同じ式として残す。
+                case "#BMW_APS_Voltage":
                 case "#BMW_ThrottelGripPosition":
                     return data[5] / 255d * 5d;
 
