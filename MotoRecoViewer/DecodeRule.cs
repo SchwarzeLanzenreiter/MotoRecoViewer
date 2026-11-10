@@ -176,15 +176,17 @@ namespace MotoRecoViewer
      
                 // CANID 10C
                 // BMW Throttel Valve Position
-                // Data6/255*100
+                // Data6/254*100
+                // 上限は254(全開で254に張り付き、255は出ない)。2025-2026年のログ366本で確認(2026-11-10)。
                 case "#BMW_ThrottelValvePosition":
-                    return data[5] / 255d * 100d;
+                    return data[5] / 254d * 100d;
 
                 // CANID 10C
                 // BMW Throttel Position
-                // Data8/255*100
+                // Data8/254*100
+                // 上限は254。根拠はThrottelValvePositionと同じ(2026-11-10)。
                 case "#BMW_ThrottelPosition":
-                    return data[7] / 255d * 100d;
+                    return data[7] / 254d * 100d;
 
                 // CANID 110
                 // BMW Ignition Timing
