@@ -1,0 +1,40 @@
+RPM,10C,#BMW_RPM,-2866,0,10000,True,True,False,3
+ThrottelValvePosition,10C,#BMW_ThrottelValvePosition,-16711872,0,100,False,True,False,1
+ThrottelPosition,10C,#BMW_ThrottelPosition,-256,0,100,False,True,False,1
+APS Voltage,110,#BMW_APS_Voltage,-16711681,0,5,False,True,False,1
+FrBrakeDown,120,#BMW_FrBrake1,-65408,0,100,False,True,False,1
+FrBrakeUp,120,#BMW_FrBrake2,-8372224,0,100,False,True,False,1
+RrBrake1,120,#BMW_RrBrake1,-32768,0,100,False,True,False,1
+RrBrake2,120,#BMW_RrBrake2,-8372224,0,100,False,True,False,1
+FrStroke,29C,#BMW_FrStroke,-8355585,0,300,False,True,False,1
+RrStroke,29C,#BMW_RrStroke,-16744193,0,300,False,True,False,1
+LeanAngle,10C,#BMW_LeanAngle,-256,50,-50,True,True,False,1
+FrSpeed1,293,#BMW_FrSpeed1,-65536,0,200,False,True,False,1
+FrSpeed2,293,#BMW_FrSpeed2,-8323328,0,200,False,True,False,1
+DistFrSpeed1,293,#BMW_DistFrSpeed1,-8323328,0,200,False,True,False,1
+RrSpeed,293,#BMW_RrSpeed,-16711681,0,200,False,True,False,1
+SlipRate,293,#BMW_SlipRate,-128,-10,10,False,True,True,1
+Gear,2BC,#BMW_Gear,-16744448,-54,6,False,True,False,1
+X_Axis_G,178,#BMW_XAxisG,-8355840,-2,2,False,True,True,1
+Y_Axis_G,174,#BMW_YAxisG,-16711936,-2,2,False,True,True,1
+Z_Axis_G,17C,#BMW_ZAxisG,-16744448,-2,2,False,True,True,1
+RollRate,178,#BMW_RollRate,-32768,-166,166,False,True,False,1
+YawRate,174,#BMW_YawRate,-65281,-166,166,False,True,False,1
+AirTemp,3FA,#BMW_AirTemp,-16711681,-10,100,False,True,False,1
+WaterTemp,2BC,#BMW_WaterTemp,-16776961,-10,100,False,True,False,1
+OilTemp,3FA,#BMW_OilTemp,-32704,-10,100,False,True,False,1
+DistCountFr,2B0,#BMW_DistCountFr,-4144960,0,70000,False,True,False,1
+AccumulatedDistCountFr,2B0,#BMW_AccumulatedDistCountFr,-32576,0,200,False,True,False,1
+DistCountRr,2B0,#BMW_DistCountRr,-4144960,0,256,False,True,False,1
+AccumulatedDistCountRr,2B0,#BMW_AccumulatedDistCountRr,-8355585,0,200,False,True,False,1
+FuelCounter,2BC,#BMW_FuelCount,-4144960,0,70000,False,True,False,1
+AccumulatedFuelCounter,2BC,#BMW_AccumulatedFuelCount,-32768,0,5,False,True,False,1
+FuelLevel,2D0,#BMW_FuelLevel,-256,0,100,False,True,False,1
+OdMeter,3F8,#BMW_OdMeter,-12550016,0,100000,False,True,False,1
+FuelConsumption,2BC,#BMW_FuelConsumption,-16711936,0,30,False,True,False,1
+Range,2BC,#BMW_Range,-16711681,0,700,False,True,False,1
+lat (deg) ,7FF,#GPS_Latitude,-16711936,-90,90,False,True,False,1
+lon (deg) ,7FF,#GPS_Longitude,-256,-180,180,False,True,False,1
+Speed,7FE,#GPS_Speed,-65536,0,200,False,True,False,1
+alt (m) ,7FE,#GPS_Altitude,-16711681,0,3500,False,True,False,1
+Distance,7FE,#GPS_Distance,-65536,0,300,False,True,False,1

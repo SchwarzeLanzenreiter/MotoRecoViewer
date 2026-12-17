@@ -99,6 +99,16 @@
 - 既存の ddf ファイルはチャンネル名（Throttel Grip Position）・計算式名・グラフ範囲（0〜100）を自分で持っている。旧名の計算式を消したので、旧名のままの ddf ではこのチャンネルが 0 になる。ddf 側を APS Voltage / #BMW_APS_Voltage / 0〜5 に直すこと。
 - 同じ変更を MotoRecoMovie（869307d）、MotoNavi シミュレーター（b84cd75）、スマホアプリ（059bd78）にも入れた。MotoRecoCloud はこの信号を使っていない。
 
+## 2026-12-17 配布ファイルの準備
+
+| コミット | 変更内容 | 理由 | 決めた人 |
+|---|---|---|---|
+| このコミット | 版を 1.5.0 に、THIRD-PARTY-NOTICES.txt・README・samples/BMW.ddf を追加、配布 zip の構成（同梱物と除外物） | サイトの入手方法を GitHub Releases へのリンクにするが Release が 0 件だったため。1.4.0 以降にデコード結果が変わっているので版を上げた | Schwarze（「MotoRecoViewer は配布ファイルを準備して」「B案で進めて」＝地図は現状のまま注意書き）／Claude（版番号・同梱物） |
+
+- 地図のソースは変更していない。README に「地図について / About maps」を加え、地図サービスの利用規約は利用者の責任であることを書いた。
+- 配布 zip の同梱物：MotoRecoViewer.exe・.exe.config・実行に要る dll（x64\SQLite.Interop.dll を含む）・LICENSE・README.md・THIRD-PARTY-NOTICES.txt・samples\BMW.ddf。除外物：.pdb・.xml・.application・.manifest・ショートカット（.lnk）・app.publish・x86 フォルダ（ビルドの副産物と 32bit 用）。
+- GitHub への公開はまだ。
+
 ## 未決・保留
 
 - LeanAngle の較正：ロールレートとの比が 2〜3% ずれる。実車測定待ち（2026-10-21 時点）。
